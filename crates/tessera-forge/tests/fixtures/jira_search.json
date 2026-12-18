@@ -1,0 +1,30 @@
+{
+  "isLast": true,
+  "issues": [
+    {
+      "id": "10042",
+      "key": "TES-42",
+      "fields": {
+        "summary": "Keep the terminal responsive",
+        "description": {
+          "type": "doc",
+          "version": 1,
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [{ "type": "text", "text": "First paragraph" }]
+            },
+            {
+              "type": "paragraph",
+              "content": [{ "type": "text", "text": "More details." }]
+            }
+          ]
+        },
+        "labels": ["terminal", "performance"],
+        "assignee": { "displayName": "Ada Lovelace" },
+        "status": { "name": "In Progress" },
+        "updated": "2026-12-10T12:00:00.000+0000"
+      }
+    }
+  ]
+}

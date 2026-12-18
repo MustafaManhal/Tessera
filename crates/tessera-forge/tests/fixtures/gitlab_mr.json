@@ -1,0 +1,15 @@
+{
+  "iid": 17,
+  "title": "Keep the terminal responsive",
+  "state": "opened",
+  "draft": true,
+  "web_url": "https://gitlab.com/acme/tessera/-/merge_requests/17",
+  "sha": "d34db33f",
+  "merge_status": "can_be_merged",
+  "detailed_merge_status": "mergeable",
+  "pipeline": {
+    "id": 92,
+    "status": "success",
+    "web_url": "https://gitlab.com/acme/tessera/-/pipelines/92"
+  }
+}

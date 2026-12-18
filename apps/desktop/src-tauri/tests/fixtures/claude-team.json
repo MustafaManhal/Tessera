@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "name": "team-lead",
+      "agentId": "team-lead@session-fixture-",
+      "agentType": "team-lead"
+    },
+    {
+      "name": "researcher",
+      "agentId": "researcher@session-fixture-",
+      "agentType": "Explore"
+    }
+  ]
+}
