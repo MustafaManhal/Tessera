@@ -1,0 +1,18 @@
+# Verified sources and uncertainties: .ai/research/agents.md (2026-11-11).
+id = "opencode"
+name = "OpenCode"
+binaries = ["opencode"]
+version-cmd = ["opencode", "--version"]
+prompt-mode = "flag:--prompt"
+resume = ["opencode", "--session", "{external_session_id}"]
+yolo-flags = ["--auto"]
+hooks = "none"
+install-url = "https://opencode.ai/docs/"
+docs-url = "https://opencode.ai/docs/cli/"
+icon = "code"
+install-command = "npm install -g @opencode/cli"
+# opencode-ai (1.x) owns the same `opencode` command, so npm refuses (EEXIST) to install @opencode/cli beside it.
+install-command-windows = "npm uninstall -g opencode-ai; npm install -g --allow-scripts=@opencode/cli @opencode/cli"
+uninstall-command-windows = "npm uninstall -g opencode-ai @opencode/cli"
+[usage]
+source = "none"
